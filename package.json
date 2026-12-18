@@ -1,0 +1,14 @@
+{
+  "name": "day-three-status-line",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "One deadpan status update from an agent whose five-minute task reached day three.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
